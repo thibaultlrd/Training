@@ -1,0 +1,8 @@
+path: /home/thibault/Projects/datasets/foetus 
+train: images_train.txt
+val: images_val.txt
+
+# Classes
+names:
+  0: foetus
+

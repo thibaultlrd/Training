@@ -1,0 +1,64 @@
+Starting training for 10 epochs
+Model input size: 256x256
+Batch size: 8
+Learning rate: 0.01
+Train samples: 14786
+Val samples: 621
+Starting training for 10 epochs
+Model input size: 256x256
+Batch size: 8
+Learning rate: 0.01
+Train samples: 14786
+Val samples: 621
+Starting training for 10 epochs
+Model input size: 256x256
+Batch size: 8
+Learning rate: 0.01
+Train samples: 14786
+Val samples: 621
+Starting training for 10 epochs (checkpointing only)
+Model input size: 256x256
+Batch size: 8
+Learning rate: 0.01
+Train samples: 14786
+Epoch 1 - train_loss: 7.1605, train_box: 2.9921, train_obj: 2.0537, train_cls: 2.1147
+Best loss so far: 7.1605
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_1.pth
+--------------------------------------------------------------------------------
+Epoch 2 - train_loss: 6.8487, train_box: 2.9993, train_obj: 1.8004, train_cls: 2.0491
+Best loss so far: 6.8487
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_2.pth
+--------------------------------------------------------------------------------
+Epoch 3 - train_loss: 6.4148, train_box: 2.9999, train_obj: 1.4627, train_cls: 1.9522
+Best loss so far: 6.4148
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_3.pth
+--------------------------------------------------------------------------------
+Epoch 4 - train_loss: 5.9363, train_box: 2.9965, train_obj: 1.1155, train_cls: 1.8242
+Best loss so far: 5.9363
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_4.pth
+--------------------------------------------------------------------------------
+Epoch 5 - train_loss: 5.5200, train_box: 2.9991, train_obj: 0.8387, train_cls: 1.6822
+Best loss so far: 5.5200
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_5.pth
+--------------------------------------------------------------------------------
+Epoch 6 - train_loss: 5.1440, train_box: 2.9609, train_obj: 0.6402, train_cls: 1.5429
+Best loss so far: 5.1440
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_6.pth
+--------------------------------------------------------------------------------
+Epoch 7 - train_loss: 4.7838, train_box: 2.8802, train_obj: 0.4957, train_cls: 1.4078
+Best loss so far: 4.7838
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_7.pth
+--------------------------------------------------------------------------------
+Epoch 8 - train_loss: 4.5428, train_box: 2.8821, train_obj: 0.3853, train_cls: 1.2753
+Best loss so far: 4.5428
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_8.pth
+--------------------------------------------------------------------------------
+Epoch 9 - train_loss: 4.2851, train_box: 2.8322, train_obj: 0.3065, train_cls: 1.1464
+Best loss so far: 4.2851
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_9.pth
+--------------------------------------------------------------------------------
+Epoch 10 - train_loss: 4.0424, train_box: 2.7526, train_obj: 0.2496, train_cls: 1.0402
+Best loss so far: 4.0424
+Checkpoint saved: runs/train/checkpoints/checkpoint_epoch_10.pth
+--------------------------------------------------------------------------------
+Training completed. Best loss: 4.0424
